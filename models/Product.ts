@@ -1,0 +1,3 @@
+import mongoose,{Schema,models,model} from 'mongoose';
+const ProductSchema=new Schema({name:{type:String,required:true,trim:true},slug:{type:String,required:true,unique:true,index:true},description:{type:String,required:true},price:{type:Number,required:true,min:0},compareAtPrice:{type:Number,min:0},category:{type:String,required:true,index:true},brand:{type:String,default:'LUXORA'},images:[String],stock:{type:Number,default:0,min:0},rating:{type:Number,default:4.8,min:0,max:5},reviewsCount:{type:Number,default:0},featured:{type:Boolean,default:false}},{timestamps:true});
+export const Product=models.Product||model('Product',ProductSchema);

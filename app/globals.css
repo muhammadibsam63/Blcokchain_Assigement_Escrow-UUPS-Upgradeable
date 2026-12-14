@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme{
+ --color-ink:#080808; --color-panel:#111111; --color-card:#171717; --color-gold:#D6AD55;
+ --color-cream:#F5F5F5; --color-muted:#A1A1AA; --color-line:#262626;
+ --font-serif:Georgia,'Times New Roman',serif; --font-sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#F5F5F5;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#D6AD55;color:#080808}
+.input{width:100%;background:#111;border:1px solid #262626;color:#F5F5F5;padding:.7rem .9rem;font-size:.9rem;outline:none}
+.input:focus{border-color:#D6AD55}
+.btn-gold{display:inline-flex;align-items:center;gap:.5rem;background:#D6AD55;color:#080808;font-weight:600;padding:.8rem 1.6rem;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+.btn-gold:hover{background:#e6c278}.btn-gold:disabled{opacity:.5}
+.btn-outline{display:inline-flex;align-items:center;gap:.5rem;border:1px solid #3a3a3a;color:#F5F5F5;padding:.8rem 1.6rem;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+.btn-outline:hover{border-color:#D6AD55;color:#D6AD55}
+.eyebrow{color:#D6AD55;letter-spacing:.35em;text-transform:uppercase;font-size:.7rem;font-weight:600}
